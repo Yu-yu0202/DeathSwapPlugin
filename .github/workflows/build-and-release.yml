@@ -21,17 +21,11 @@ jobs:
         check-latest: true
         distribution: 'temurin'
 
-    - name: Clean
-      run: mvn clean
-
     - name: Validate
       run: mvn validate
 
     - name: Compile
       run: mvn compile
-
-    - name: Test
-      run: mvn test
 
     - name: Package
       run: mvn package
