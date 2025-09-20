@@ -28,3 +28,6 @@ target/*
 
 # IDEA Folder
 .idea/*
+
+# VSCode Config
+.vscode/*
